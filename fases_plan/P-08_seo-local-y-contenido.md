@@ -54,8 +54,10 @@ _(pendiente — se completa antes de empezar a construir cada entregable)_
   botella es contenido/autoridad, no algo técnico.
 - Indexación sana: 23 de 24 páginas indexadas, 1 bloqueada por robots.txt
   (intencional).
-- `/servicios/consulta/` tiene 17 impresiones y 0 clics — candidata a
-  revisar título/meta description para mejorar CTR.
+- `/servicios/consulta/` tiene 17 impresiones y 0 clics, posición media
+  10.1 — candidata a revisar título/meta description para mejorar CTR.
+  2026-11-28: título y meta description actualizados anteponiendo
+  "Psicólogo en Pereira" (antes "Consulta Psicológica Individual").
 - Los artículos más nuevos (burnout docente, cuándo ir al psicólogo, DBT)
   aún no muestran impresiones — normal, son muy recientes.
 - El redirect 301 del artículo viejo de ansiedad (`/blog/por-que-la-ansiedad-no-es-el-enemigo/`)
